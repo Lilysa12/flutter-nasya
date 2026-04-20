@@ -69,7 +69,7 @@ class _MyHomePageState extends State<MyHomePage> {
                           letterSpacing: 0.25)
                         ),
                         Text(
-                          "2311102259 - Maulisa Elvita Sari", // <-- Identitas sudah disesuaikan
+                          "2311102246 - Annasya Maulafidatu Zahra",
                           style: TextStyle(
                             fontSize: 14,
                             fontWeight: FontWeight.w500,
